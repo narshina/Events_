@@ -7,14 +7,16 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#FF960B',
-        orange: '#FF7802',
+        // primary: '#FF960B',
+        // orange: '#FF7802',
+        primary: '#00B894',
+        orange: '#55EFC4',
         gray: '#403e3e'
       },
       height: {
         'screen-90': '90vh',
         'basic-screen': '66vh',
-        'screen-50': '50vh', 
+        'screen-50': '50vh',
       },
       minHeight: {
         'basic-screen': '66vh',

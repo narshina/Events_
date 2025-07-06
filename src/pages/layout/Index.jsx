@@ -3,7 +3,6 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faChevronRight, faGaugeHigh, faUserLock, faStopwatch, faCalendarCheck, faGear, faSignOutAlt } from '@fortawesome/free-solid-svg-icons';
 import { Link, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { useEffect, useState } from 'react';
-import LogoImg from '../../assets/Logo.png';
 import Dashboard from '../dashboard/Index';
 import RoleManagement from '../administation/roleManagement/RoleManagement';
 import UserManagement from '../administation/userManagement/UserManagement';
@@ -20,6 +19,9 @@ import StaticPages from '../settings/staticPages/StaticPages';
 import Faq from '../settings/faq/Faq';
 import Notification from '../settings/notification/Notification';
 import AlertModal from '../../components/AlertModal';
+
+// import LogoImg from '../../assets/Logo.png';
+import LogoImg from '../../assets/sqd.png';
 
 const Avatar = () => (
     <div className="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center">
@@ -307,7 +309,7 @@ const Index = () => {
                                     />
                                 </svg>
                             </button>
-                            <Link to="/admin/" className="flex ms-2">
+                            <Link to="/admin/" className="flex ms-2 h-16">
                                 <img
                                     src={LogoImg}
                                     alt="Logo"
