@@ -20,8 +20,8 @@ import Faq from '../settings/faq/Faq';
 import Notification from '../settings/notification/Notification';
 import AlertModal from '../../components/AlertModal';
 
-// import LogoImg from '../../assets/Logo.png';
-import LogoImg from '../../assets/sqd.png';
+ import LogoImg from '../../assets/Logo.png';
+//import LogoImg from '../../assets/sqd.png';
 
 const Avatar = () => (
     <div className="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center">
